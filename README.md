@@ -114,8 +114,8 @@ The visual design, animations, responsive layout, SEO metadata, sitemap and QR c
 ## Contact
 
 - **Email:** mohamed.elhady.dev@gmail.com
-- **LinkedIn:** [https://linkedin.com/in/mohamed-elhady](https://www.linkedin.com/in/mohamed-elhady-78923a24b/)
-- **GitHub:** [https://github.com/MohamedElhady-Dev](https://github.com/Mo-Elhady)
+- **LinkedIn:** https://linkedin.com/in/mohamed-elhady
+- **GitHub:** https://github.com/MohamedElhady-Dev
 - **Live site:** https://mo-elhady.github.io/
 
 ---
