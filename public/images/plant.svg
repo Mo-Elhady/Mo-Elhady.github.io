@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="95%">
+      <stop offset="0%" stop-color="#0b3d2a"/>
+      <stop offset="55%" stop-color="#052310"/>
+      <stop offset="100%" stop-color="#020a05"/>
+    </radialGradient>
+    <linearGradient id="leaf1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a3ff6b"/>
+      <stop offset="100%" stop-color="#2fae54"/>
+    </linearGradient>
+    <linearGradient id="leaf2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dff9a"/>
+      <stop offset="100%" stop-color="#1f7a3d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#4ade80" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <!-- holo rings -->
+  <ellipse cx="400" cy="400" rx="180" ry="52" fill="none" stroke="#4ade80" stroke-opacity="0.4" stroke-width="2"/>
+  <ellipse cx="400" cy="400" rx="120" ry="34" fill="none" stroke="#4ade80" stroke-opacity="0.25" stroke-width="1.5"/>
+  <ellipse cx="400" cy="400" rx="60" ry="18" fill="#4ade80" fill-opacity="0.08"/>
+  <!-- plant -->
+  <path d="M400 396 V252" stroke="#3fae5c" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M400 300 C330 290 292 240 288 180 C350 196 392 240 400 300 Z" fill="url(#leaf1)"/>
+  <path d="M400 330 C470 318 508 268 512 208 C450 226 408 270 400 330 Z" fill="url(#leaf2)"/>
+  <path d="M400 350 C368 344 352 320 350 296 C372 304 388 322 400 350 Z" fill="url(#leaf2)" fill-opacity="0.8"/>
+  <!-- roots -->
+  <g stroke="#4ade80" stroke-opacity="0.5" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M400 398 C380 420 360 428 340 432"/>
+    <path d="M400 398 C420 420 440 428 462 430"/>
+    <path d="M400 399 C398 420 394 432 380 446"/>
+    <path d="M400 399 C404 422 410 434 420 448"/>
+  </g>
+  <!-- data nodes -->
+  <g fill="#67e8f9">
+    <circle cx="340" cy="432" r="4"/><circle cx="462" cy="430" r="4"/>
+    <circle cx="380" cy="446" r="3"/><circle cx="420" cy="448" r="3"/>
+  </g>
+  <!-- HUD chip -->
+  <rect x="318" y="452" width="164" height="34" rx="8" fill="#04150c" stroke="#4ade80" stroke-opacity="0.5"/>
+  <text x="400" y="474" text-anchor="middle" font-family="monospace" font-size="15" fill="#4ade80">Smart Care · AI</text>
+  <g stroke="#4ade80" stroke-opacity="0.35" fill="none" stroke-width="1.5">
+    <path d="M40 40 h70 v34 h50"/><circle cx="40" cy="40" r="3.5"/><circle cx="160" cy="74" r="3.5"/>
+    <path d="M760 480 h-70 v-34 h-50"/><circle cx="760" cy="480" r="3.5"/><circle cx="640" cy="446" r="3.5"/>
+  </g>
+</svg>

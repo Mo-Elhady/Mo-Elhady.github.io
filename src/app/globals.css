@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    @apply bg-space text-emerald-100/90 font-body antialiased overflow-x-hidden;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(22, 163, 74, 0.13), transparent),
+      radial-gradient(ellipse 60% 40% at 90% 110%, rgba(34, 211, 238, 0.05), transparent),
+      linear-gradient(180deg, #020a05 0%, #04150c 45%, #020a05 100%);
+    min-height: 100vh;
+  }
+
+  ::selection {
+    @apply bg-neon/25 text-neon;
+  }
+
+  ::-webkit-scrollbar {
+    width: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-space;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-line rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-neon/60;
+  }
+
+  input,
+  textarea {
+    color-scheme: dark;
+  }
+}
+
+@layer components {
+  /* ── Digital grid / circuit background layers ─────────────── */
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(74, 222, 128, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(74, 222, 128, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, black 30%, transparent 75%);
+  }
+
+  .bg-circuit {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%234ade80' stroke-opacity='0.10' stroke-width='1'%3E%3Cpath d='M20 20h60v40h80V20h60'/%3E%3Cpath d='M140 120h60v60'/%3E%3Cpath d='M20 180h80v-40h60'/%3E%3Cpath d='M220 40v80h-40'/%3E%3Cpath d='M60 240v-40h100'/%3E%3Ccircle cx='20' cy='20' r='3'/%3E%3Ccircle cx='220' cy='20' r='3'/%3E%3Ccircle cx='140' cy='120' r='3'/%3E%3Ccircle cx='220' cy='180' r='3'/%3E%3Ccircle cx='100' cy='180' r='3'/%3E%3Ccircle cx='160' cy='200' r='3'/%3E%3Ccircle cx='60' cy='240' r='3'/%3E%3Ccircle cx='20' cy='180' r='3'/%3E%3Ccircle cx='80' cy='60' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* ── Glass / HUD panels ───────────────────────────────────── */
+  .glass-panel {
+    @apply rounded-2xl border border-line/60 bg-panel/60 backdrop-blur-md shadow-glow-sm;
+  }
+
+  .hud-card {
+    @apply relative rounded-xl border border-line/70 bg-panel/70 backdrop-blur-sm transition-all duration-300;
+  }
+  .hud-card::before,
+  .hud-card::after {
+    content: "";
+    @apply pointer-events-none absolute h-4 w-4 border-neon/70 transition-all duration-300;
+  }
+  .hud-card::before {
+    @apply left-0 top-0 rounded-tl border-l-2 border-t-2 -translate-x-px -translate-y-px;
+  }
+  .hud-card::after {
+    @apply bottom-0 right-0 rounded-br border-b-2 border-r-2 translate-x-px translate-y-px;
+  }
+  .hud-card:hover::before,
+  .hud-card:hover::after {
+    @apply h-6 w-6 border-neon;
+  }
+
+  /* ── Neon text & buttons ──────────────────────────────────── */
+  .neon-text {
+    @apply text-neon;
+    text-shadow: 0 0 18px rgba(74, 222, 128, 0.55);
+  }
+
+  .btn-neon {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-neon/60 bg-neon/10 px-5 py-2.5
+      font-head font-semibold text-neon transition-all duration-300
+      hover:bg-neon/20 hover:shadow-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon/60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line/70 bg-white/[0.03] px-5 py-2.5
+      font-head font-semibold text-emerald-100 transition-all duration-300
+      hover:border-neon/50 hover:text-neon hover:shadow-glow-sm
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon/60;
+  }
+
+  .chip {
+    @apply rounded-md border border-line/70 bg-deep/80 px-2.5 py-1 text-xs font-head font-medium text-mint;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-line/70 bg-deep/80 px-4 py-3 text-sm text-emerald-50
+      placeholder:text-emerald-100/30 transition-colors
+      focus:border-neon/60 focus:outline-none focus:ring-1 focus:ring-neon/40;
+  }
+
+  .label-field {
+    @apply mb-1.5 block font-head text-xs font-semibold uppercase tracking-wider text-mint/80;
+  }
+
+  .section-label {
+    @apply font-head text-sm font-semibold uppercase tracking-[0.3em] text-neon;
+  }
+
+  .divider-glow {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-neon/50 to-transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

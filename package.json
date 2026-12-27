@@ -1,0 +1,31 @@
+{
+  "name": "mohamed-elhady-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium futuristic personal portfolio of Mohamed Elhady - CODE. DESIGN. GROW.",
+  "homepage": "https://mo-elhady.github.io/",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "export": "next build && node -e \"require('fs').cpSync('out','docs',{recursive:true})\"",
+    "start": "next dev"
+  },
+  "dependencies": {
+    "framer-motion": "^11.11.9",
+    "lucide-react": "^0.451.0",
+    "next": "^14.2.15",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.11",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "typescript": "^5.6.3"
+  }
+}
