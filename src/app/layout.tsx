@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Orbitron, Rajdhani, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { BASE_PATH } from "@/lib/asset";
 import CustomCursor from "@/components/CustomCursor";
 import BackgroundLayers from "@/components/BackgroundLayers";
 
@@ -26,7 +27,7 @@ const code = JetBrains_Mono({
   variable: "--font-mono",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://mo-elhady.github.io";
+const siteUrl = `https://mo-elhady.github.io${BASE_PATH}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
     description:
       "Designing Interfaces. Building Solutions. Growing Impact. Computer Science graduate, mobile app developer and AI enthusiast.",
     siteName: "Mohamed Elhady Portfolio",
-    images: [{ url: "/images/profile.jpg", width: 864, height: 872, alt: "Mohamed Elhady" }],
+    images: [{ url: `${siteUrl}/images/profile.jpg`, width: 864, height: 872, alt: "Mohamed Elhady" }],
   },
   twitter: {
     card: "summary_large_image",

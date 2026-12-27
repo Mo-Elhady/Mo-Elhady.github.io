@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { motion, useReducedMotion } from "framer-motion";
 import { FolderGit2, Mail, MapPin, ChevronDown } from "lucide-react";
 import type { SiteConfig } from "@/lib/types";
@@ -124,7 +125,7 @@ export default function Hero({ site }: { site: SiteConfig }) {
               style={{ maskImage: "linear-gradient(to bottom, black 68%, transparent 93%)", WebkitMaskImage: "linear-gradient(to bottom, black 68%, transparent 93%)" }}
             >
               <Image
-                src={site.profileImage || "/images/profile.png"}
+                src={site.profileImage || asset("/images/profile.png")}
                 alt={`Portrait of ${site.name} — Computer Science Graduate, Mobile App Developer & Graphic Designer`}
                 fill
                 priority

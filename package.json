@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Premium futuristic personal portfolio of Mohamed Elhady - CODE. DESIGN. GROW.",
-  "homepage": "https://mo-elhady.github.io/",
+  "homepage": "https://mo-elhady.github.io/mohamed-elhady-portfolio/",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

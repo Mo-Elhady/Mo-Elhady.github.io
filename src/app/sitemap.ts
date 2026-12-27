@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
+import { BASE_PATH } from "@/lib/asset";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://mo-elhady.github.io";
+  const base = `https://mo-elhady.github.io${BASE_PATH}`;
   return [
     {
       url: `${base}/`,

@@ -4,6 +4,7 @@
  * only used to seed the database on first run.
  */
 import type { SiteConfig, Project, Technology } from "./types";
+import { asset } from "./asset";
 
 export const DEFAULT_SITE_CONFIG: Omit<SiteConfig, "_id"> = {
   name: "MOHAMED ELHADY",
@@ -37,8 +38,8 @@ export const DEFAULT_SITE_CONFIG: Omit<SiteConfig, "_id"> = {
   email: "mohamed.elhady.dev@gmail.com",
   linkedin: "https://linkedin.com/in/mohamed-elhady",
   github: "https://github.com/MohamedElhady-Dev",
-  portfolioUrl: "https://mo-elhady.github.io",
-  profileImage: "/images/profile.png",
+  portfolioUrl: "https://mo-elhady.github.io/mohamed-elhady-portfolio/",
+  profileImage: asset("/images/profile.png"),
   educationTitle: "Bachelor's Degree in Computer Science",
   university: "Faculty of Computers and Information, Zagazig University, Egypt",
   graduationStatus: "Graduated",
@@ -56,7 +57,7 @@ export const DEFAULT_PROJECTS: Array<Omit<Project, "_id" | "createdAt">> = [
       "AI-powered mobile app that classifies strawberry leaf diseases using deep learning.",
     details:
       "An AI-powered mobile application that classifies strawberry leaf diseases using deep learning. The model analyzes leaf images on-device and instantly identifies common diseases, helping farmers act early and protect their crops.",
-    image: "/images/strawberry.svg",
+    image: asset("/images/strawberry.svg"),
     tags: ["Flutter", "TensorFlow", "Dart"],
     status: "Completed",
     githubUrl: "https://github.com/MohamedElhady-Dev",
@@ -70,7 +71,7 @@ export const DEFAULT_PROJECTS: Array<Omit<Project, "_id" | "createdAt">> = [
       "Computer vision app that identifies grape leaf diseases and supports smart agriculture.",
     details:
       "A computer vision application that identifies grape leaf diseases and supports smart agriculture. Built with a deep learning pipeline and a clean Flutter interface, it brings fast, reliable diagnostics to the field.",
-    image: "/images/grape.svg",
+    image: asset("/images/grape.svg"),
     tags: ["Flutter", "TensorFlow", "Dart"],
     status: "Completed",
     githubUrl: "https://github.com/MohamedElhady-Dev",
@@ -84,7 +85,7 @@ export const DEFAULT_PROJECTS: Array<Omit<Project, "_id" | "createdAt">> = [
       "An app for tracking plant health, growth, and care with AI insights and smart reminders.",
     details:
       "An application for tracking plant health, growth, and care with AI insights and smart reminders. It combines computer vision, a Node.js & MongoDB backend, and smart notifications to keep every plant healthy.",
-    image: "/images/plant.svg",
+    image: asset("/images/plant.svg"),
     tags: ["Flutter", "Node.js", "MongoDB"],
     status: "In Progress",
     githubUrl: "https://github.com/MohamedElhady-Dev",
