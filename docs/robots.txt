@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://mo-elhady.github.io/mohamed-elhady-portfolio/sitemap.xml
+Sitemap: https://mo-elhady.github.io/sitemap.xml

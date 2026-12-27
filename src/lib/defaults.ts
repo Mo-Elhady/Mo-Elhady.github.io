@@ -38,7 +38,7 @@ export const DEFAULT_SITE_CONFIG: Omit<SiteConfig, "_id"> = {
   email: "mohamed.elhady.dev@gmail.com",
   linkedin: "https://linkedin.com/in/mohamed-elhady",
   github: "https://github.com/MohamedElhady-Dev",
-  portfolioUrl: "https://mo-elhady.github.io/mohamed-elhady-portfolio/",
+  portfolioUrl: "https://mo-elhady.github.io/",
   profileImage: asset("/images/profile.png"),
   educationTitle: "Bachelor's Degree in Computer Science",
   university: "Faculty of Computers and Information, Zagazig University, Egypt",

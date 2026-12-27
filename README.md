@@ -4,7 +4,7 @@
 
 A futuristic personal portfolio for **Mohamed Elhady** — Computer Science graduate, mobile app developer and graphic designer. Built with Next.js 14, TypeScript, Tailwind CSS and Framer Motion, and published as a fully static site on GitHub Pages.
 
-**Live site:** https://mo-elhady.github.io/mohamed-elhady-portfolio/
+**Live site:** https://mo-elhady.github.io/
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
@@ -95,13 +95,13 @@ npm run export
 
 This runs `next build` (which writes the static site to `out/`) and copies it into `docs/`.
 
-Because this repository is published as a GitHub Pages *project* site, the site is served from a sub-path (`/<repo-name>/`), so the build is run with that sub-path as the base path:
+This repository is published as the account's GitHub Pages site at the root URL, so the export is built without a base path:
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/mohamed-elhady-portfolio npm run export
+npm run export
 ```
 
-`next.config.mjs` passes that value to Next's `basePath`, and `src/lib/asset.ts` prefixes the image paths in `public/` with it. Building without the variable produces a root-relative build, which is what you want on a custom domain or any host that serves the site from `/`.
+`next.config.mjs` leaves Next's `basePath` empty by default, and `src/lib/asset.ts` keeps image paths root-relative. Set `NEXT_PUBLIC_BASE_PATH` only if you later publish this as a project site under a sub-path.
 
 GitHub Pages is configured to publish from the **`main`** branch, **`/docs`** folder, so the live site is rebuilt whenever `docs/` changes on `main`.
 
@@ -124,7 +124,7 @@ The visual design, animations, responsive layout, SEO metadata, sitemap and QR c
 - **Email:** mohamed.elhady.dev@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/mohamed-elhady-78923a24b/
 - **GitHub:** https://github.com/Mo-Elhady
-- **Live site:** https://mo-elhady.github.io/mohamed-elhady-portfolio/
+- **Live site:** https://mo-elhady.github.io/
 
 ---
 
